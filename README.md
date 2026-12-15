@@ -1,4 +1,4 @@
-# General Purpose Reverse Proxy for Snowpark Container Services
+# General Purpose Reverse Proxy for Snowpark Container Services 
 This repo is an example of a general purpose reverse proxy
 using nginx to gather multiple services deployed in Snowpark
 Container Services under a single exposed ingress endpoint URL.
